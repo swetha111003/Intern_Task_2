@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(135deg, #f6d7ff, #c3ecff);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .result-card {
+            background-color: #ffffff;
+            padding: 25px 30px;
+            border-radius: 12px;
+            width: 420px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+
+        h2 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        td {
+            padding: 10px;
+            font-size: 14px;
+            color: #34495e;
+        }
+
+        td:first-child {
+            font-weight: bold;
+            background-color: #f2f6ff;
+            width: 40%;
+        }
+
+        tr:nth-child(even) td {
+            background-color: #fafafa;
+        }
+
+        a {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            text-decoration: none;
+            padding: 10px;
+            border-radius: 6px;
+            background: linear-gradient(135deg, #6c63ff, #4e9cff);
+            color: white;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        a:hover {
+            box-shadow: 0 6px 15px rgba(108,99,255,0.4);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="result-card">
+        <h2>Registration Details</h2>
+
+        <table>
+            <tr><td>Name</td><td><%= username %></td></tr>
+            <tr><td>Email</td><td><%= email %></td></tr>
+            <tr><td>Gender</td><td><%= gender %></td></tr>
+            <tr><td>Phone</td><td><%= phone %></td></tr>
+            <tr><td>Course</td><td><%= course %></td></tr>
+        </table>
+
+        <a href="/">Go Back</a>
+    </div>
+</body>
+</html>

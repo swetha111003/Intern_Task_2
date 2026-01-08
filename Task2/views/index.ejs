@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(135deg, #c3ecff, #f6d7ff);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        table {
+            background-color: #ffffff;
+            padding: 25px 30px;
+            border-radius: 12px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+            width: 420px;
+        }
+
+        td {
+            padding: 8px 5px;
+            font-size: 14px;
+            color: #34495e;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #6c63ff;
+            box-shadow: 0 0 6px rgba(108,99,255,0.5);
+        }
+
+        input[type="radio"] {
+            width: auto;
+            margin-right: 4px;
+        }
+
+        select {
+            background-color: #fafafa;
+        }
+
+        button {
+            padding: 10px 18px;
+            margin: 8px;
+            border-radius: 6px;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        button[type="submit"] {
+            background: linear-gradient(135deg, #6c63ff, #4e9cff);
+            color: white;
+        }
+
+        button[type="submit"]:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(108,99,255,0.4);
+        }
+
+        button[type="reset"] {
+            background: linear-gradient(135deg, #ff7676, #ff4e4e);
+            color: white;
+        }
+
+        button[type="reset"]:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(255,78,78,0.4);
+        }
+
+        input[type="checkbox"] {
+            width: auto;
+            margin-right: 6px;
+        }
+    </style>
+</head>
+
+<body>
+<center>
+    <div>
+        <h2>Registration Form</h2>
+
+        <form action="/submit" method="POST">
+            <table cellpadding="8">
+                <tr>
+                    <td>Full Name</td>
+                    <td><input type="text" name="username" required></td>
+                </tr>
+
+                <tr>
+                    <td>Email</td>
+                    <td><input type="email" name="email" required></td>
+                </tr>
+
+                <tr>
+                    <td>Password</td>
+                    <td><input type="password" name="password" minlength="6" required></td>
+                </tr>
+
+                <tr>
+                    <td>Gender</td>
+                    <td>
+                        <input type="radio" name="gender" value="Male" required> Male
+                        <input type="radio" name="gender" value="Female"> Female
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Phone</td>
+                    <td><input type="tel" name="phone" pattern="[0-9]{10}" required></td>
+                </tr>
+
+                <tr>
+                    <td>Course</td>
+                    <td>
+                        <select name="course" required>
+                            <option value="">--Select--</option>
+                            <option value="Web Development">Web Development</option>
+                            <option value="Java">Java</option>
+                            <option value="Python">Python</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2">
+                        <input type="checkbox" required> I agree to terms
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2" align="center">
+                        <button type="submit">Register</button>
+                        <button type="reset">Reset</button>
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+</center>
+</body>
+</html>
